@@ -28,6 +28,7 @@
         box-shadow: 8px 8px 0 0 var(--clr-gray-950);
         max-width: 384px;
         padding: 1.5rem;
+        border-radius: 20px;
     }
     .blog-card  {
         display: grid;
@@ -96,9 +97,32 @@
         height: 40px;
         border-radius: 50%;
     } 
-    
+
     .article-author-name {
         font-weight: 500;
         font-size: 0.95rem;
         color: var(--clr-gray-950);
     }
+
+    .attribution {
+        font-size: 11px;
+        text-align: center;
+        margin-top: 2rem;
+    }   
+    .attribution a {
+        color: hsl(228, 45%, 44%);
+    }       
+
+    @media (min-width: 375px)  {
+        main {
+            padding: 2rem;
+        }
+    }
+
+.article {
+    gap: 1.25rem;   
+}
+
+.article-excerpt {
+    font-size: 0.95rem; 
+}
